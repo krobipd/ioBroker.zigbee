@@ -29,8 +29,8 @@
     "@iobroker/dm-utils": "^3.0.17",
     "humanize-duration": "^3.33.2",
     "tar": "^7.5.2",
-    "zigbee-herdsman": "^11.2.0",
-    "zigbee-herdsman-converters": "^26.139.0"
+    "zigbee-herdsman": "https://github.com/krobipd/zigbee-herdsman/tarball/be4da6a1927e8cc93fe7c98880e6a83810ad09ae",
+    "zigbee-herdsman-converters": "26.139.0"
   },
   "description": "Zigbee devices",
   "devDependencies": {
