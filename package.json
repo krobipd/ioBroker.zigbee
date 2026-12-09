@@ -29,7 +29,7 @@
     "@iobroker/dm-utils": "^3.0.17",
     "humanize-duration": "^3.33.2",
     "tar": "^7.5.2",
-    "zigbee-herdsman": "11.3.0",
+    "zigbee-herdsman": "https://registry.npmjs.org/zigbee-herdsman/-/zigbee-herdsman-11.3.0.tgz",
     "zigbee-herdsman-converters": "26.139.0"
   },
   "description": "Zigbee devices",
